@@ -2,6 +2,10 @@
 
 Cada versão diz a data, o que mudou e a data em que as fontes foram relidas. O número tem três partes: a primeira muda quando o método muda a ponto de o trabalho feito pela versão anterior precisar de revisão; a segunda, quando entra regra ou programa novo; a terceira, quando se corrige erro ou se atualiza fonte.
 
+## Versão 1.1.2, de 28/12/2026
+
+O catálogo de instalação pelo Claude Code, `.claude-plugin/marketplace.json`, ganhou o campo `renames`, que liga o nome antigo do pacote, `peticao-cidh`, ao atual, `peticao-cidh-cordioli`. A documentação do Claude Code (https://code.claude.com/docs/en/plugins/host-marketplace) prevê esse campo para que o pacote instalado pelo nome antigo passe a carregar pelo novo, em vez de dar erro de pacote não encontrado. O campo não alcança o nome do próprio catálogo, que mudou na versão 1.1.1, de modo que vale ainda o aviso daquela versão: quem registrou o catálogo pelo nome antigo registra-o de novo, com os comandos do README. O catálogo passou no validador do Claude Code (`claude plugin validate`), e a skill, no validador do formato Agent Skills (`skills-ref`, https://agentskills.io/specification). A skill não mudou, e as fontes não foram relidas nesta versão.
+
 ## Versão 1.1.1, de 28/12/2026
 
 O repositório passou a chamar-se `skills-direitos-humanos-cordioli`, e o pacote de instalação pelo Claude Code, `peticao-cidh-cordioli`, para que o arquivo baixado leve o sobrenome do autor, como já o leva a pasta da skill. O GitHub redireciona o endereço antigo, ao passo que quem instalou pelo Claude Code registra o catálogo de novo, com os comandos do README. A apresentação do autor ficou igual à do perfil e passou a indicar os outros dois repositórios. Na skill, duas palavras foram trocadas, sem mudança de método: "dono da conta" no arquivo do envio e "forma adotada" em uma mensagem do conferidor. As fontes não foram relidas nesta versão.

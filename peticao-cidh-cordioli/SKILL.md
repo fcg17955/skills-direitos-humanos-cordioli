@@ -5,7 +5,7 @@ license: CC-BY-4.0
 compatibility: Python 3 para os programas da pasta scripts; PyMuPDF, opcional, para contar as páginas dos anexos.
 metadata:
   author: Fernando Cordioli Garcia
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # Petição individual à Comissão Interamericana de Direitos Humanos: método
