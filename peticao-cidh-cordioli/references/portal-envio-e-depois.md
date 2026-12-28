@@ -17,7 +17,7 @@ A leitura e o teste criam rascunhos na conta usada. Cada rascunho anota-se com o
 
 ## 3. A conta de quem envia decide-se antes do preenchimento
 
-Só acompanha a petição pelo Portal quem figura nela como parte peticionária. Decide-se com a vítima, ou com quem peticiona por ela, se o envio sai da conta de quem peticiona ou da conta do advogado, que a petição designa como representante. A senha é digitada pelo titular da conta; quem preenche não a recebe.
+Só acompanha a petição pelo Portal quem figura nela como parte peticionária. Decide-se com a vítima, ou com quem peticiona por ela, se o envio sai da conta de quem peticiona ou da conta do advogado, que a petição designa como representante. A senha é digitada pelo dono da conta; quem preenche não a recebe.
 
 ## 4. O pacote ao escritório do advogado basta-se a si mesmo
 

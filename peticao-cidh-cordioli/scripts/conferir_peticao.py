@@ -284,7 +284,7 @@ else:
     print("\n[3] QUADRO DO CASO: nao informado; conferencia de fato, via, artigo, objecao e pedido NAO feita")
 
 # ---------- 4. siglas
-print("\n[4] SIGLA USADA ANTES DE DEFINIDA (forma da casa: nome por extenso — SIGLA)")
+print("\n[4] SIGLA USADA ANTES DE DEFINIDA (forma adotada: nome por extenso — SIGLA)")
 corpo = "\n".join(l for l in texto.split("\n") if not l.startswith((":::", "#")))
 corpo = re.sub(r"https?://\S+", " ", corpo)
 corpo = RE_PEND.sub(" ", corpo)
